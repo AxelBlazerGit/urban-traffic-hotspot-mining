@@ -21,10 +21,9 @@ python src/traffic_hotspot.py
 Cluster plots saved in results/ folder after running.
 
 ## References
-See report in report/ folder.
-```
+See report in `report/` folder.
 
-**Step 5 — Add requirements.txt**
+# Step 5 — Add requirements.txt
 ```
 numpy
 pandas
@@ -34,3 +33,4 @@ tensorflow
 keras
 h5py
 scipy
+```
